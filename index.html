@@ -45,6 +45,10 @@
   .links a:hover{color:var(--text)}
   .links a::after{content:"";position:absolute;bottom:-6px;right:0;width:0;height:2px;background:var(--grad);transition:.3s}
   .links a:hover::after{width:100%}
+  .lang-btn{background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--text);font-family:inherit;font-weight:800;font-size:14px;
+       padding:8px 14px;border-radius:12px;cursor:pointer;transition:.2s;margin-inline-start:auto}
+  .lang-btn:hover{border-color:var(--accent)}
+  .nav-in .nav-cta{margin-inline-start:0}
   .menu-btn{display:none;background:none;border:0;color:var(--text);font-size:28px;cursor:pointer}
 
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 26px;border-radius:14px;font-family:inherit;
@@ -242,18 +246,19 @@
   <div class="container nav-in">
     <a href="#home" class="brand">
       <span class="logo"><img src="logo.png" alt="بصمة إعلان" onerror="this.replaceWith(document.getElementById('logoSvg').content.cloneNode(true))"></span>
-      <span><b>بصمة إعلان</b><small>BASMA E'LAN</small></span>
+      <span><b data-en="Basma E&#x27;lan">بصمة إعلان</b><small>BASMA E'LAN</small></span>
     </a>
     <div class="links" id="links">
-      <a href="#home">الرئيسية</a>
-      <a href="#services">خدماتنا</a>
-      <a href="#how">إزاي بنشتغل</a>
-      <a href="#work">أعمالنا</a>
-      <a href="#clients">عملاؤنا</a>
-      <a href="#reviews">آراء العملاء</a>
-      <a href="#contact">تواصل معنا</a>
+      <a href="#home" data-en="Home">الرئيسية</a>
+      <a href="#services" data-en="Services">خدماتنا</a>
+      <a href="#how" data-en="How We Work">إزاي بنشتغل</a>
+      <a href="#work" data-en="Our Work">أعمالنا</a>
+      <a href="#clients" data-en="Clients">عملاؤنا</a>
+      <a href="#reviews" data-en="Reviews">آراء العملاء</a>
+      <a href="#contact" data-en="Contact">تواصل معنا</a>
     </div>
-    <a class="btn btn-grad btn-sm nav-cta" href="https://wa.me/201005028284" target="_blank" data-wa>اطلب فيديوك</a>
+    <a class="btn btn-grad btn-sm nav-cta" href="https://wa.me/201005028284" target="_blank" data-wa data-en="Order Your Video">اطلب فيديوك</a>
+    <button class="lang-btn" id="langBtn" aria-label="Language">EN</button>
     <button class="menu-btn" id="menuBtn" aria-label="القائمة">☰</button>
   </div>
 </nav>
@@ -261,56 +266,56 @@
 <header class="hero" id="home">
   <div class="container hero-grid">
     <div>
-      <span class="eyebrow rv">🎬 فيديوهات إعلانية بتقنيات الذكاء الاصطناعي</span>
-      <h1 class="rv">خلّي إعلانك<br><span class="shine">يسيب بصمة!</span></h1>
-      <p class="lead rv">بنحوّل فكرتك لفيديو إعلاني احترافي بصوت واقعي جدًا وتصميم يخطف الأنظار، ويليق بمكانة البراند بتاعك.</p>
+      <span class="eyebrow rv" data-en="🎬 AI-powered video advertising">🎬 فيديوهات إعلانية بتقنيات الذكاء الاصطناعي</span>
+      <h1 class="rv" data-en="Make your ad&lt;br&gt;&lt;span class=&quot;shine&quot;&gt;leave a mark!&lt;/span&gt;">خلّي إعلانك<br><span class="shine">يسيب بصمة!</span></h1>
+      <p class="lead rv" data-en="We turn your idea into a professional video ad with an ultra-realistic voice and eye-catching visuals that match your brand&#x27;s standing.">بنحوّل فكرتك لفيديو إعلاني احترافي بصوت واقعي جدًا وتصميم يخطف الأنظار، ويليق بمكانة البراند بتاعك.</p>
       <div class="cta rv">
-        <a class="btn btn-wa" href="https://wa.me/201005028284?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D9%85%D9%84%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A" target="_blank" data-wa>كلّمنا واتساب</a>
-        <a class="btn btn-ghost" href="#work">شوف أعمالنا ↓</a>
+        <a class="btn btn-wa" href="https://wa.me/201005028284?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D9%85%D9%84%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A" target="_blank" data-wa data-en="Chat on WhatsApp">كلّمنا واتساب</a>
+        <a class="btn btn-ghost" href="#work" data-en="See Our Work ↓">شوف أعمالنا ↓</a>
       </div>
-      <div class="checks rv"><span>صوت واقعي جدًا</span><span>جودة Full HD</span><span>ريلز وإعلانات</span></div>
+      <div class="checks rv"><span data-en="Ultra-realistic voice">صوت واقعي جدًا</span><span data-en="Full HD quality">جودة Full HD</span><span data-en="Reels &amp;amp; ads">ريلز وإعلانات</span></div>
     </div>
     <div class="hero-media rv">
       <div class="frame">
         <video id="heroVid" src="videos/smart-technology-cinematic.mp4" autoplay muted loop playsinline preload="metadata"></video>
-        <button class="unmute" id="unmute">🔊 شغّل الصوت</button>
+        <button class="unmute" id="unmute"></button>
       </div>
-      <div class="float-badge fb1"><i>🎙️</i>صوت واقعي جدًا</div>
-      <div class="float-badge fb2"><i>🤖</i>تصميم بالذكاء الاصطناعي</div>
+      <div class="float-badge fb1"><i>🎙️</i><span data-en="Ultra-realistic voice">صوت واقعي جدًا</span></div>
+      <div class="float-badge fb2"><i>🤖</i><span data-en="AI-powered design">تصميم بالذكاء الاصطناعي</span></div>
     </div>
   </div>
 </header>
 
 <div class="container">
   <div class="stats rv" id="stats">
-    <div class="stat"><div class="v" data-count="13">0</div><div class="k">فيديو في المعرض</div></div>
-    <div class="stat"><div class="v" id="sDur">0</div><div class="k">دقيقة إعلانات</div></div>
-    <div class="stat"><div class="v">Full HD</div><div class="k">جودة التسليم</div></div>
-    <div class="stat"><div class="v">🎙️</div><div class="k">صوت باللهجة اللي تختارها</div></div>
+    <div class="stat"><div class="v" data-count="13">0</div><div class="k" data-en="Videos in portfolio">فيديو في المعرض</div></div>
+    <div class="stat"><div class="v" id="sDur">0</div><div class="k" data-en="Minutes of ads">دقيقة إعلانات</div></div>
+    <div class="stat"><div class="v">Full HD</div><div class="k" data-en="Delivery quality">جودة التسليم</div></div>
+    <div class="stat"><div class="v">🎙️</div><div class="k" data-en="Voice in your chosen dialect">صوت باللهجة اللي تختارها</div></div>
   </div>
 </div>
 
 <section id="services">
   <div class="container">
     <div class="sec-head rv">
-      <span class="eyebrow">خدماتنا</span>
-      <h2>كل اللي إعلانك <span class="shine">محتاجه</span> في مكان واحد</h2>
-      <p>من الفكرة لحد الفيديو النهائي — إحنا بنتولى كل حاجة.</p>
+      <span class="eyebrow" data-en="Services">خدماتنا</span>
+      <h2 data-en="Everything your ad &lt;span class=&quot;shine&quot;&gt;needs&lt;/span&gt; in one place">كل اللي إعلانك <span class="shine">محتاجه</span> في مكان واحد</h2>
+      <p data-en="From idea to final video — we handle everything.">من الفكرة لحد الفيديو النهائي — إحنا بنتولى كل حاجة.</p>
     </div>
     <div class="services">
       <div class="svc featured rv">
         <div class="ic">🎙️</div>
         <div>
-          <h3>صوت واقعي جدًا</h3>
-          <p>تعليق صوتي طبيعي كأنه بني آدم بالظبط، باللغة واللهجة اللي تختارها — مصري، خليجي، فصحى، أو إنجليزي. صوت بيقنع العميل ويوصّل رسالتك صح.</p>
+          <h3 data-en="Ultra-realistic voice">صوت واقعي جدًا</h3>
+          <p data-en="Natural voice-over that sounds exactly like a real person, in the language and dialect you choose — Egyptian, Gulf, Modern Standard Arabic, or English. A voice that convinces customers and delivers your message right.">تعليق صوتي طبيعي كأنه بني آدم بالظبط، باللغة واللهجة اللي تختارها — مصري، خليجي، فصحى، أو إنجليزي. صوت بيقنع العميل ويوصّل رسالتك صح.</p>
           <div class="wave"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
         </div>
-        <span class="badge">الأكثر طلبًا</span>
+        <span class="badge" data-en="Most requested">الأكثر طلبًا</span>
       </div>
-      <div class="svc rv"><div class="ic">🤖</div><h3>تصميم بالذكاء الاصطناعي</h3><p>مشاهد ولقطات احترافية معمولة بأحدث تقنيات الذكاء الاصطناعي، من غير تكلفة تصوير.</p></div>
-      <div class="svc rv"><div class="ic">🎬</div><h3>فيديو إعلاني كامل</h3><p>إعلان متكامل لحد دقيقة كاملة: سكريبت، صوت، مونتاج، وموسيقى.</p></div>
-      <div class="svc rv"><div class="ic">📱</div><h3>ريلز للسوشيال ميديا</h3><p>فيديوهات طولي وأفقي جاهزة للفيسبوك والإنستجرام والتيك توك.</p></div>
-      <div class="svc rv"><div class="ic">✨</div><h3>جودة Full HD</h3><p>تسليم بأعلى جودة، ومونتاج سينمائي بيخلّي البراند بتاعك يبان أكبر.</p></div>
+      <div class="svc rv"><div class="ic">🤖</div><h3 data-en="AI-Powered Design">تصميم بالذكاء الاصطناعي</h3><p data-en="Professional scenes and shots created with the latest AI technology — no filming costs.">مشاهد ولقطات احترافية معمولة بأحدث تقنيات الذكاء الاصطناعي، من غير تكلفة تصوير.</p></div>
+      <div class="svc rv"><div class="ic">🎬</div><h3 data-en="Complete Video Ad">فيديو إعلاني كامل</h3><p data-en="A complete ad up to a full minute: script, voice, editing, and music.">إعلان متكامل لحد دقيقة كاملة: سكريبت، صوت، مونتاج، وموسيقى.</p></div>
+      <div class="svc rv"><div class="ic">📱</div><h3 data-en="Social Media Reels">ريلز للسوشيال ميديا</h3><p data-en="Vertical and horizontal videos ready for Facebook, Instagram, and TikTok.">فيديوهات طولي وأفقي جاهزة للفيسبوك والإنستجرام والتيك توك.</p></div>
+      <div class="svc rv"><div class="ic">✨</div><h3 data-en="Full HD quality">جودة Full HD</h3><p data-en="Top-quality delivery with cinematic editing that makes your brand look bigger.">تسليم بأعلى جودة، ومونتاج سينمائي بيخلّي البراند بتاعك يبان أكبر.</p></div>
     </div>
   </div>
 </section>
@@ -318,14 +323,14 @@
 <section id="how">
   <div class="container">
     <div class="sec-head rv">
-      <span class="eyebrow">إزاي بنشتغل</span>
-      <h2>4 خطوات و<span class="shine">إعلانك جاهز</span></h2>
+      <span class="eyebrow" data-en="How We Work">إزاي بنشتغل</span>
+      <h2 data-en="4 steps and &lt;span class=&quot;shine&quot;&gt;your ad is ready&lt;/span&gt;">4 خطوات و<span class="shine">إعلانك جاهز</span></h2>
     </div>
     <div class="steps">
-      <div class="step rv"><div class="n">1</div><h4>ابعتلنا فكرتك</h4><p>كلّمنا واتساب واحكيلنا عن مشروعك واللي عايز توصّله.</p></div>
-      <div class="step rv"><div class="n">2</div><h4>السكريبت والصوت</h4><p>بنكتب السكريبت ونختار الصوت واللهجة المناسبة لجمهورك.</p></div>
-      <div class="step rv"><div class="n">3</div><h4>التنفيذ</h4><p>بنصمم المشاهد ونعمل المونتاج والموسيقى باحترافية.</p></div>
-      <div class="step rv"><div class="n">4</div><h4>استلم فيديوك</h4><p>بتشوف الفيديو وتستلمه جاهز للنشر بجودة Full HD.</p></div>
+      <div class="step rv"><div class="n">1</div><h4 data-en="Send Us Your Idea">ابعتلنا فكرتك</h4><p data-en="Message us on WhatsApp and tell us about your project and your message.">كلّمنا واتساب واحكيلنا عن مشروعك واللي عايز توصّله.</p></div>
+      <div class="step rv"><div class="n">2</div><h4 data-en="Script &amp;amp; Voice">السكريبت والصوت</h4><p data-en="We write the script and pick the right voice and dialect for your audience.">بنكتب السكريبت ونختار الصوت واللهجة المناسبة لجمهورك.</p></div>
+      <div class="step rv"><div class="n">3</div><h4 data-en="Production">التنفيذ</h4><p data-en="We design the scenes and handle editing and music professionally.">بنصمم المشاهد ونعمل المونتاج والموسيقى باحترافية.</p></div>
+      <div class="step rv"><div class="n">4</div><h4 data-en="Get Your Video">استلم فيديوك</h4><p data-en="Review your video and receive it ready to publish in Full HD.">بتشوف الفيديو وتستلمه جاهز للنشر بجودة Full HD.</p></div>
     </div>
   </div>
 </section>
@@ -333,9 +338,9 @@
 <section id="work">
   <div class="container">
     <div class="sec-head rv">
-      <span class="eyebrow">أعمالنا</span>
-      <h2>شغل <span class="shine">بيتكلم عن نفسه</span></h2>
-      <p>دوس على أي فيديو وشوفه بنفسك.</p>
+      <span class="eyebrow" data-en="Our Work">أعمالنا</span>
+      <h2 data-en="Work that &lt;span class=&quot;shine&quot;&gt;speaks for itself&lt;/span&gt;">شغل <span class="shine">بيتكلم عن نفسه</span></h2>
+      <p data-en="Click any video to watch it.">دوس على أي فيديو وشوفه بنفسك.</p>
     </div>
     <div class="toolbar" id="chips"></div>
     <div class="grid" id="grid"></div>
@@ -345,26 +350,26 @@
 <section id="clients">
   <div class="container">
     <div class="sec-head rv">
-      <span class="eyebrow">عملاؤنا</span>
-      <h2>جهات <span class="shine">وثقت فينا</span></h2>
-      <p>فخورين بثقة شركات ومؤسسات اختارت بصمة إعلان تحكي قصتها.</p>
+      <span class="eyebrow" data-en="Clients">عملاؤنا</span>
+      <h2 data-en="Brands that &lt;span class=&quot;shine&quot;&gt;trust us&lt;/span&gt;">جهات <span class="shine">وثقت فينا</span></h2>
+      <p data-en="Proud of the companies and organizations that chose Basma E&#x27;lan to tell their story.">فخورين بثقة شركات ومؤسسات اختارت بصمة إعلان تحكي قصتها.</p>
     </div>
     <div class="clients">
       <div class="rv">
-        <a class="client" href="https://www.facebook.com/profile.php?id=61565171412630" target="_blank" rel="noopener"><img src="clients/smart-technology.png" alt="Smart Technology Company"><span class="fb">صفحتهم على فيسبوك</span></a>
+        <a class="client" href="https://www.facebook.com/profile.php?id=61565171412630" target="_blank" rel="noopener"><img src="clients/smart-technology.png" alt="Smart Technology Company"><span class="fb" data-en="Facebook page">صفحتهم على فيسبوك</span></a>
         <div class="client-name">Smart Technology Company</div>
       </div>
       <div class="rv">
-        <a class="client" href="https://www.facebook.com/Amityacadem" target="_blank" rel="noopener"><img src="clients/amity-academy.png" alt="Amity Academy"><span class="fb">صفحتهم على فيسبوك</span></a>
+        <a class="client" href="https://www.facebook.com/Amityacadem" target="_blank" rel="noopener"><img src="clients/amity-academy.png" alt="Amity Academy"><span class="fb" data-en="Facebook page">صفحتهم على فيسبوك</span></a>
         <div class="client-name">Amity Academy</div>
       </div>
       <div class="rv">
-        <a class="client" href="https://www.facebook.com/goodlifewithyourchildren/" target="_blank" rel="noopener"><img src="clients/one-to-one.png" alt="One To One Autism Center"><span class="fb">صفحتهم على فيسبوك</span></a>
+        <a class="client" href="https://www.facebook.com/goodlifewithyourchildren/" target="_blank" rel="noopener"><img src="clients/one-to-one.png" alt="One To One Autism Center"><span class="fb" data-en="Facebook page">صفحتهم على فيسبوك</span></a>
         <div class="client-name">One To One Autism Center</div>
       </div>
       <div class="rv">
-        <a class="client" href="https://www.facebook.com/profile.php?id=100066810668911" target="_blank" rel="noopener"><img src="clients/tefl-mobdea.png" alt="مؤسسة طفل مبدع للتأهيل"><span class="fb">صفحتهم على فيسبوك</span></a>
-        <div class="client-name">مؤسسة طفل مبدع للتأهيل</div>
+        <a class="client" href="https://www.facebook.com/profile.php?id=100066810668911" target="_blank" rel="noopener"><img src="clients/tefl-mobdea.png" alt="مؤسسة طفل مبدع للتأهيل"><span class="fb" data-en="Facebook page">صفحتهم على فيسبوك</span></a>
+        <div class="client-name" data-en="Tefl Mobdea Rehabilitation Foundation">مؤسسة طفل مبدع للتأهيل</div>
       </div>
     </div>
   </div>
@@ -373,21 +378,21 @@
 <section id="reviews">
   <div class="container">
     <div class="sec-head rv">
-      <span class="eyebrow">آراء العملاء</span>
-      <h2>رضا عملائنا هو <span class="shine">أهم نتيجة</span></h2>
+      <span class="eyebrow" data-en="Reviews">آراء العملاء</span>
+      <h2 data-en="Client satisfaction is &lt;span class=&quot;shine&quot;&gt;our best result&lt;/span&gt;">رضا عملائنا هو <span class="shine">أهم نتيجة</span></h2>
     </div>
     <div class="tgrid">
       <div class="tcard rv">
-        <div class="tquote">«الفيديو جميل، ممتاز، <span class="hl">زي ما كنت عايزاه بالضبط</span>. شكرًا جزيلًا ❤️»</div>
+        <div class="tquote" data-en="“The video is beautiful, excellent — &lt;span class=&quot;hl&quot;&gt;exactly what I wanted&lt;/span&gt;. Thank you so much ❤️”">«الفيديو جميل، ممتاز، <span class="hl">زي ما كنت عايزاه بالضبط</span>. شكرًا جزيلًا ❤️»</div>
         <div class="tfoot">
-          <div class="who"><div class="avatar">⭐</div><div><b>عميلة بصمة إعلان</b><span>فيديو إعلاني — دقيقة</span></div></div>
-          <button class="btn btn-ghost btn-sm" onclick="openModal(VIDEOS.findIndex(v=>v.file.includes('12-04')))">▶ شاهد الفيديو</button>
+          <div class="who"><div class="avatar">⭐</div><div><b data-en="Basma E&#x27;lan client">عميلة بصمة إعلان</b><span data-en="1-minute video ad">فيديو إعلاني — دقيقة</span></div></div>
+          <button class="btn btn-ghost btn-sm" onclick="openModal(VIDEOS.findIndex(v=>v.file.includes('12-04')))" data-en="▶ Watch the video">▶ شاهد الفيديو</button>
         </div>
       </div>
       <div class="tcard rv">
-        <div class="tquote">«<span class="hl">تحفة جدًا</span>، ومش آخر تعامل 🌹»</div>
+        <div class="tquote" data-en="“&lt;span class=&quot;hl&quot;&gt;Absolutely amazing&lt;/span&gt; — and definitely not our last project together 🌹”">«<span class="hl">تحفة جدًا</span>، ومش آخر تعامل 🌹»</div>
         <div class="tfoot">
-          <div class="who"><div class="avatar">⭐</div><div><b>عميلة بصمة إعلان</b><span>فيديو إعلاني — دقيقة</span></div></div>
+          <div class="who"><div class="avatar">⭐</div><div><b data-en="Basma E&#x27;lan client">عميلة بصمة إعلان</b><span data-en="1-minute video ad">فيديو إعلاني — دقيقة</span></div></div>
         </div>
       </div>
     </div>
@@ -397,13 +402,13 @@
 <section id="contact">
   <div class="container">
     <div class="contact rv">
-      <span class="eyebrow">تواصل معنا</span>
-      <h2>جاهز تعمل إعلان <span class="shine">يسيب بصمة؟</span></h2>
-      <p>كلّمنا دلوقتي واحجز فيديو مشروعك</p>
+      <span class="eyebrow" data-en="Contact">تواصل معنا</span>
+      <h2 data-en="Ready for an ad that &lt;span class=&quot;shine&quot;&gt;leaves a mark?&lt;/span&gt;">جاهز تعمل إعلان <span class="shine">يسيب بصمة؟</span></h2>
+      <p data-en="Contact us now and book your project&#x27;s video">كلّمنا دلوقتي واحجز فيديو مشروعك</p>
       <div class="big num">01005028284</div>
       <div class="cta">
-        <a class="btn btn-wa" href="https://wa.me/201005028284" target="_blank" data-wa>واتساب</a>
-        <a class="btn btn-ghost" href="tel:+201005028284">📞 اتصال</a>
+        <a class="btn btn-wa" href="https://wa.me/201005028284" target="_blank" data-wa data-en="WhatsApp">واتساب</a>
+        <a class="btn btn-ghost" href="tel:+201005028284" data-en="📞 Call">📞 اتصال</a>
       </div>
     </div>
   </div>
@@ -414,14 +419,14 @@
     <div class="foot">
       <a href="#home" class="brand">
         <span class="logo"><img src="logo.png" alt="" onerror="this.replaceWith(document.getElementById('logoSvg').content.cloneNode(true))"></span>
-        <span><b>بصمة إعلان</b><small>BASMA E'LAN</small></span>
+        <span><b data-en="Basma E&#x27;lan">بصمة إعلان</b><small>BASMA E'LAN</small></span>
       </a>
       <div class="links">
-        <a href="#services">خدماتنا</a><a href="#work">أعمالنا</a><a href="#reviews">آراء العملاء</a><a href="#contact">تواصل معنا</a>
+        <a href="#services" data-en="Services">خدماتنا</a><a href="#work" data-en="Our Work">أعمالنا</a><a href="#reviews" data-en="Reviews">آراء العملاء</a><a href="#contact" data-en="Contact">تواصل معنا</a>
       </div>
       <a class="num" href="tel:+201005028284" style="font-weight:800">01005028284</a>
     </div>
-    <div class="copy">© <span id="yr"></span> بصمة إعلان — جميع الحقوق محفوظة</div>
+    <div class="copy">© <span id="yr"></span> <span data-en="Basma E&#x27;lan — All rights reserved">بصمة إعلان — جميع الحقوق محفوظة</span></div>
   </div>
 </footer>
 
@@ -432,8 +437,8 @@
     <div class="bar">
       <h3 id="mTitle"></h3>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <a class="btn btn-grad btn-sm" href="https://wa.me/201005028284?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%B2%D9%8A%20%D8%AF%D9%87" target="_blank">عايز فيديو زي ده</a>
-        <button class="btn btn-ghost btn-sm" id="mClose">إغلاق ✕</button>
+        <a class="btn btn-grad btn-sm" href="https://wa.me/201005028284?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%B2%D9%8A%20%D8%AF%D9%87" target="_blank" data-en="I want a video like this">عايز فيديو زي ده</a>
+        <button class="btn btn-ghost btn-sm" id="mClose" data-en="Close ✕">إغلاق ✕</button>
       </div>
     </div>
     <video id="mVideo" controls playsinline></video>
@@ -460,6 +465,7 @@ const VIDEOS = [
 const $ = s => document.querySelector(s);
 const fmt = s => { if(!isFinite(s)) return '—'; s=Math.round(s); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0'); };
 
+document.querySelectorAll('[data-en]').forEach(el=>el.dataset.ar=el.innerHTML);
 document.querySelectorAll('[data-wa]').forEach(a=>a.prepend(document.getElementById('waIcon').content.cloneNode(true)));
 
 const nav=$('#nav');
@@ -469,7 +475,7 @@ document.querySelectorAll('#links a').forEach(a=>a.addEventListener('click',()=>
 $('#yr').textContent=new Date().getFullYear();
 
 $('#unmute').onclick=e=>{ const v=$('#heroVid'); v.muted=!v.muted; if(!v.muted){v.currentTime=0;v.play();}
-  e.target.textContent=v.muted?'🔊 شغّل الصوت':'🔇 اكتم الصوت'; };
+  e.target.textContent=v.muted?UI[LANG].on:UI[LANG].off; };
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);
   if(e.target.id==='stats') setTimeout(countAll,300);} }),{threshold:.12});
@@ -485,7 +491,7 @@ const projects=['الكل',...new Set(VIDEOS.map(v=>v.project))];
 function renderChips(){
   $('#chips').innerHTML=projects.map(p=>{
     const n=p==='الكل'?VIDEOS.length:VIDEOS.filter(v=>v.project===p).length;
-    return `<button class="chip ${p===filter?'active':''}" data-p="${p}">${p}<span class="c">${n}</span></button>`;
+    return `<button class="chip ${p===filter?'active':''}" data-p="${p}">${tp(p)}<span class="c">${n}</span></button>`;
   }).join('');
   document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{filter=c.dataset.p;renderChips();renderGrid();});
 }
@@ -498,9 +504,9 @@ function renderGrid(){
         <video src="${v.file}#t=1.5" preload="metadata" muted playsinline></video>
         <div class="play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div>
         <div class="dur">${v.dur!=null?fmt(v.dur):'…'}</div>
-        ${v.fmtLabel?`<div class="fmt">${v.fmtLabel}</div>`:''}
+        ${v.fmt?`<div class="fmt">${UI[LANG][v.fmt]}</div>`:''}
       </div>
-      <div class="meta"><h3>${v.title}</h3><span class="tag">${v.project}</span></div>
+      <div class="meta"><h3>${tr(v)}</h3><span class="tag">${tp(v.project)}</span></div>
     </div>`;
   }).join('');
   document.querySelectorAll('.card').forEach(c=>{
@@ -516,7 +522,7 @@ let loaded=0;
 VIDEOS.forEach(v=>{
   const el=document.createElement('video'); el.preload='metadata'; el.src=v.file;
   el.onloadedmetadata=()=>{ v.dur=el.duration; const w=el.videoWidth,h=el.videoHeight;
-    v.fmtLabel=h>w?'ريل طولي':(h===w?'مربع':'أفقي'); done(); };
+    v.fmt=h>w?'v':(h===w?'sq':'h'); done(); };
   el.onerror=done;
 });
 function done(){ if(++loaded===VIDEOS.length){ renderGrid(); countAll(); } }
@@ -532,14 +538,53 @@ function countAll(){
 }
 
 function openModal(i){ if(i<0) return; const v=VIDEOS[i];
-  $('#mTitle').textContent=v.title; $('#mVideo').src=v.file; $('#modal').classList.add('open');
+  $('#mTitle').textContent=tr(v); $('#mVideo').src=v.file; $('#modal').classList.add('open');
   $('#heroVid').pause(); $('#mVideo').play().catch(()=>{}); }
 function closeModal(){ const m=$('#mVideo'); m.pause(); m.removeAttribute('src'); m.load(); $('#modal').classList.remove('open'); $('#heroVid').play().catch(()=>{}); }
 $('#mClose').onclick=closeModal;
 $('#modal').onclick=e=>{ if(e.target.id==='modal') closeModal(); };
 addEventListener('keydown',e=>{ if(e.key==='Escape') closeModal(); });
 
+
+// ===== i18n =====
+const EN_TITLES={
+ "إعلان Basma Center":"Basma Center Ad","إعلان GoCar":"GoCar Ad",
+ "Smart Technology — نسخة سينمائية":"Smart Technology — Cinematic Cut",
+ "Smart Technology — إعلان بالتعليق الصوتي":"Smart Technology — Voice-Over Ad",
+ "Smart Technology — تطبيقات الموبايل":"Smart Technology — Mobile Apps",
+ "Smart Technology — ريل 30 ثانية":"Smart Technology — 30s Reel",
+ "Smart Business Online — تعليق صوتي":"Smart Business Online — Voice-Over",
+ "Smart — ريل تصميم المواقع":"Smart — Web Design Reel",
+ "Smart — ريلز بالتعليق الصوتي":"Smart — Voice-Over Reels",
+ "Smart Dollar 55 — نسخة فيسبوك":"Smart Dollar 55 — Facebook Cut",
+ "فيديو إعلاني — 4 ديسمبر":"Video Ad — Dec 4","فيديو إعلاني — 26 نوفمبر":"Video Ad — Nov 26","فيديو إعلاني — 22 نوفمبر":"Video Ad — Nov 22"};
+const EN_PROJ={"أعمال أخرى":"Other Work"};
+const UI={ar:{all:'الكل',v:'ريل طولي',sq:'مربع',h:'أفقي',on:'🔊 شغّل الصوت',off:'🔇 اكتم الصوت',btn:'EN',
+               title:'بصمة إعلان | فيديوهات إعلانية احترافية'},
+          en:{all:'All',v:'Vertical',sq:'Square',h:'Landscape',on:'🔊 Unmute',off:'🔇 Mute',btn:'ع',
+               title:"Basma E'lan | Professional Video Ads"}};
+let LANG='ar';
+const tr=v=>LANG==='en'?(EN_TITLES[v.title]||v.title):v.title;
+const tp=p=>LANG==='en'?(p==='الكل'?'All':(EN_PROJ[p]||p)):p;
+function setLang(l){
+  LANG=l; const html=document.documentElement;
+  html.lang=l; html.dir=l==='en'?'ltr':'rtl'; document.title=UI[l].title;
+  document.querySelectorAll('[data-en]').forEach(el=>{
+    el.innerHTML = l==='en'?el.dataset.en:el.dataset.ar;
+    if(el.hasAttribute('data-wa')) el.prepend(document.getElementById('waIcon').content.cloneNode(true));
+  });
+  $('#langBtn').textContent=UI[l].btn;
+  const v=$('#heroVid'); $('#unmute').textContent=v.muted?UI[l].on:UI[l].off;
+  try{localStorage.setItem('lang',l);}catch(e){}
+  const u=new URL(location); if(l==='en')u.searchParams.set('lang','en'); else u.searchParams.delete('lang'); history.replaceState(null,'',u);
+  renderChips(); renderGrid();
+}
+$('#langBtn').onclick=()=>setLang(LANG==='ar'?'en':'ar');
+
+let initLang='ar'; try{initLang=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')||'ar';}catch(e){}
+$('#unmute').textContent=UI.ar.on;
 renderChips(); renderGrid(); observe();
+if(initLang==='en') setLang('en');
 </script>
 </body>
 </html>
