@@ -172,6 +172,38 @@
   .client-name{text-align:center;margin-top:14px;font-weight:700;color:var(--muted);font-size:15px}
   @media (max-width:760px){.clients{grid-template-columns:1fr;max-width:360px}}
 
+
+  /* ===== New Year ===== */
+  .ny{position:relative;border-radius:30px;overflow:hidden;padding:56px 34px;text-align:center;
+      background:radial-gradient(ellipse at top,rgba(255,197,61,.18),transparent 60%),linear-gradient(135deg,#1a1240,#2a1f7a 55%,#4a1a6b);
+      border:1px solid rgba(255,197,61,.35);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+  .ny .spark{position:absolute;width:6px;height:6px;border-radius:50%;background:#ffd76a;opacity:0;animation:twinkle 3s ease-in-out infinite}
+  @keyframes twinkle{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1.3)}}
+  .ny .fw{position:absolute;width:140px;height:140px;border-radius:50%;
+      background:repeating-conic-gradient(#ffd76a 0 3deg,transparent 3deg 30deg,#ec1e79 30deg 33deg,transparent 33deg 60deg,#c04bd6 60deg 63deg,transparent 63deg 90deg);
+      -webkit-mask:radial-gradient(circle,transparent 18%,#000 20%,#000 60%,transparent 70%);mask:radial-gradient(circle,transparent 18%,#000 20%,#000 60%,transparent 70%);
+      animation:burst 3.2s ease-out infinite;opacity:0}
+  .ny .fw.f1{top:6%;right:8%}.ny .fw.f2{top:14%;left:6%;animation-delay:1.1s;width:110px;height:110px}.ny .fw.f3{bottom:10%;right:22%;animation-delay:2.1s;width:90px;height:90px}
+  @keyframes burst{0%{transform:scale(.1) rotate(0);opacity:1}70%{opacity:.9}100%{transform:scale(1.2) rotate(40deg);opacity:0}}
+  .ny-year{font-size:clamp(70px,14vw,150px);font-weight:900;line-height:1;letter-spacing:4px;direction:ltr;position:relative;
+      background:linear-gradient(180deg,#fff3c4,#ffd76a 45%,#e8a21c);-webkit-background-clip:text;background-clip:text;color:transparent;
+      filter:drop-shadow(0 8px 30px rgba(255,197,61,.35));animation:yr 3s ease-in-out infinite}
+  @keyframes yr{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+  .ny .eyebrow{border-color:rgba(255,197,61,.5);color:#ffd76a;background:rgba(255,197,61,.1);position:relative}
+  .ny h2{font-size:clamp(26px,4vw,44px);font-weight:900;line-height:1.35;margin:10px 0 10px;position:relative}
+  .ny p{color:#d6cff0;font-size:17px;max-width:640px;margin:0 auto;position:relative}
+  .ny-ideas{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:24px 0 8px;position:relative}
+  .ny-ideas span{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);padding:7px 16px;border-radius:999px;font-weight:700;font-size:14px}
+  .countdown{display:flex;gap:14px;justify-content:center;margin:28px 0 30px;direction:ltr;position:relative}
+  .cd{background:rgba(12,10,31,.55);border:1px solid rgba(255,197,61,.3);border-radius:18px;min-width:92px;padding:14px 10px}
+  .cd b{display:block;font-size:clamp(30px,5vw,44px);font-weight:900;color:#ffd76a;line-height:1.1;font-variant-numeric:tabular-nums}
+  .cd span{font-size:13px;color:#d6cff0;font-weight:700}
+  .btn-gold{background:linear-gradient(135deg,#ffd76a,#e8a21c);color:#1a1240;box-shadow:0 10px 30px rgba(255,197,61,.35)}
+  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(255,197,61,.5)}
+  .ny .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
+  .links a.ny-link{color:#ffd76a}
+  @media (max-width:760px){.cd{min-width:70px;padding:10px 6px}.countdown{gap:8px}.ny{padding:44px 18px}}
+
   .contact{border-radius:30px;padding:60px 30px;text-align:center;
        background:linear-gradient(135deg,rgba(236,30,121,.2),rgba(123,47,160,.18) 60%,rgba(42,31,122,.25));border:1px solid rgba(236,30,121,.35)}
   .contact h2{font-size:clamp(28px,4.5vw,48px);font-weight:900;line-height:1.3;margin-top:14px}
@@ -250,6 +282,7 @@
     </a>
     <div class="links" id="links">
       <a href="#home" data-en="Home">الرئيسية</a>
+      <a href="#newyear" class="ny-link">🎆 2027</a>
       <a href="#services" data-en="Services">خدماتنا</a>
       <a href="#how" data-en="How We Work">إزاي بنشتغل</a>
       <a href="#work" data-en="Our Work">أعمالنا</a>
@@ -294,6 +327,33 @@
     <div class="stat"><div class="v">🎙️</div><div class="k" data-en="Voice in your chosen dialect">صوت باللهجة اللي تختارها</div></div>
   </div>
 </div>
+
+<section id="newyear" style="padding-bottom:20px">
+  <div class="container">
+    <div class="ny rv">
+      <div class="fw f1"></div><div class="fw f2"></div><div class="fw f3"></div>
+      <span class="eyebrow" data-en="🎆 New Year Campaign">🎆 حملة السنة الجديدة</span>
+      <div class="ny-year">2027</div>
+      <h2 data-en="Make your brand's &lt;span class=&quot;shine&quot;&gt;New Year video&lt;/span&gt; now!">اعمل فيديو <span class="shine">السنة الجديدة</span> لبراندك دلوقتي!</h2>
+      <p data-en="Start 2027 with a video ad that makes your customers remember you — a New Year greeting, a special offer, or a full recap of your year.">ابدأ 2027 بفيديو إعلاني يخلّي عملاءك يفتكروك — تهنئة بالسنة الجديدة، عرض خاص، أو ملخص لإنجازات سنتك.</p>
+      <div class="ny-ideas">
+        <span data-en="🎉 New Year greeting">🎉 تهنئة بالسنة الجديدة</span>
+        <span data-en="🏷️ New Year offers">🏷️ عروض رأس السنة</span>
+        <span data-en="📊 Your year in review">📊 ملخص إنجازات السنة</span>
+        <span data-en="🎙️ Ultra-realistic voice">🎙️ بصوت واقعي جدًا</span>
+      </div>
+      <div class="countdown" id="countdown">
+        <div class="cd"><b id="cdD">00</b><span data-en="Days">يوم</span></div>
+        <div class="cd"><b id="cdH">00</b><span data-en="Hours">ساعة</span></div>
+        <div class="cd"><b id="cdM">00</b><span data-en="Minutes">دقيقة</span></div>
+        <div class="cd"><b id="cdS">00</b><span data-en="Seconds">ثانية</span></div>
+      </div>
+      <div class="cta">
+        <a class="btn btn-gold" href="https://wa.me/201005028284?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D9%85%D9%84%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%202027" target="_blank" data-wa data-en="Book your New Year video">احجز فيديو السنة الجديدة</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="services">
   <div class="container">
@@ -583,6 +643,20 @@ $('#langBtn').onclick=()=>setLang(LANG==='ar'?'en':'ar');
 
 let initLang='ar'; try{initLang=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')||'ar';}catch(e){}
 $('#unmute').textContent=UI.ar.on;
+
+// New Year countdown (Cairo time)
+(function(){
+  const target=new Date('2027-01-01T00:00:00+02:00').getTime();
+  const box=document.querySelector('.ny');
+  for(let i=0;i<28;i++){const d=document.createElement('i');d.className='spark';
+    d.style.cssText=`top:${Math.random()*100}%;left:${Math.random()*100}%;animation-delay:${(Math.random()*3).toFixed(2)}s;animation-duration:${(2+Math.random()*2).toFixed(2)}s`;box.prepend(d);}
+  const pad=n=>String(n).padStart(2,'0');
+  function tick(){ let t=Math.max(0,target-Date.now())/1000;
+    $('#cdD').textContent=pad(Math.floor(t/86400)); t%=86400;
+    $('#cdH').textContent=pad(Math.floor(t/3600)); t%=3600;
+    $('#cdM').textContent=pad(Math.floor(t/60)); $('#cdS').textContent=pad(Math.floor(t%60)); }
+  tick(); setInterval(tick,1000);
+})();
 renderChips(); renderGrid(); observe();
 if(initLang==='en') setLang('en');
 </script>
