@@ -155,7 +155,8 @@
   .who b{display:block}
   .who span{color:var(--muted);font-size:13px}
 
-  .clients{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:980px;margin:0 auto}
+  .clients{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;max-width:1180px;margin:0 auto}
+  @media (max-width:980px){.clients{grid-template-columns:repeat(2,1fr);max-width:640px}}
   .client{background:#fff;border-radius:22px;padding:18px;aspect-ratio:4/3;display:grid;place-items:center;position:relative;
        border:3px solid transparent;transition:.3s;box-shadow:0 14px 40px rgba(0,0,0,.35)}
   .client img{width:100%;height:100%;object-fit:contain;transition:transform .4s}
@@ -346,9 +347,13 @@
     <div class="sec-head rv">
       <span class="eyebrow">عملاؤنا</span>
       <h2>جهات <span class="shine">وثقت فينا</span></h2>
-      <p>فخورين إننا اشتغلنا مع مؤسسات بتعمل فرق حقيقي في حياة الأطفال.</p>
+      <p>فخورين بثقة شركات ومؤسسات اختارت بصمة إعلان تحكي قصتها.</p>
     </div>
     <div class="clients">
+      <div class="rv">
+        <a class="client" href="https://www.facebook.com/profile.php?id=61565171412630" target="_blank" rel="noopener"><img src="clients/smart-technology.png" alt="Smart Technology Company"><span class="fb">صفحتهم على فيسبوك</span></a>
+        <div class="client-name">Smart Technology Company</div>
+      </div>
       <div class="rv">
         <a class="client" href="https://www.facebook.com/Amityacadem" target="_blank" rel="noopener"><img src="clients/amity-academy.png" alt="Amity Academy"><span class="fb">صفحتهم على فيسبوك</span></a>
         <div class="client-name">Amity Academy</div>
